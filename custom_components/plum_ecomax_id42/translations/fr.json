@@ -1,0 +1,587 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "Appareil déja connecté",
+      "discovery_failed": "Impossible de terminer la découverte du module",
+      "no_devices_found": "Aucun appareil trouvé sur le réseau",
+      "unsupported_product": "Produit non compatible"
+    },
+    "error": {
+      "cannot_connect": "Connexion échouée",
+      "timeout_connect": "Delai de connexion dépassé",
+      "unknown": "Erreur inattendue"
+    },
+    "progress": {
+      "discover_modules": "Découverte des modules de {model}...",
+      "identify_device": "Vérification du modèle d'appareil..."
+    },
+    "step": {
+      "serial": {
+        "data": {
+          "baudrate": "Débit en bauds",
+          "device": "Chemin de l'appareil"
+        },
+        "title": "Paramètres série"
+      },
+      "tcp": {
+        "data": {
+          "host": "Hôte",
+          "port": "Port"
+        },
+        "title": "Paramètres réseau"
+      },
+      "user": {
+        "menu_options": {
+          "serial": "Se connecter via le port série (RS-485)",
+          "tcp": "Se connecter via le réseau (TCP)"
+        },
+        "title": "Choix d'un type de connexion"
+      }
+    }
+  },
+  "device": {
+    "circuit": {
+      "name": "{device_name} Circuit {mixer_number}"
+    },
+    "mixer": {
+      "name": "{device_name} Mixer {mixer_number}"
+    },
+    "thermostat": {
+      "name": "{device_name} Termostat {thermostat_number}"
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "alert": {
+        "name": "Alerte"
+      },
+      "circuit_pump": {
+        "name": "Pompe de circuit"
+      },
+      "circulation_pump": {
+        "name": "Pompe de circulation"
+      },
+      "connection_status": {
+        "name": "État de la connexion"
+      },
+      "exhaust_fan": {
+        "name": "Ventilateur d'extraction"
+      },
+      "fan": {
+        "name": "Ventilateur"
+      },
+      "feeder": {
+        "name": "Alimentation"
+      },
+      "fireplace_pump": {
+        "name": "Pompe de cheminée"
+      },
+      "heating_pump": {
+        "name": "Pome à chaleur"
+      },
+      "lighter": {
+        "name": "Lighter"
+      },
+      "mixer_pump": {
+        "name": "Pompe de mélange"
+      },
+      "solar_pump": {
+        "name": "Pompe solaire"
+      },
+      "water_heater_pump": {
+        "name": "Pompe du chauffe eau"
+      }
+    },
+    "climate": {
+      "thermostat": {
+        "name": "Thermostat",
+        "state_attributes": {
+          "preset_mode": {
+            "state": {
+              "airing": "Aération",
+              "antifreeze": "Antigel",
+              "holidays": "Vacances",
+              "party": "Fête",
+              "schedule": "Programme"
+            }
+          }
+        }
+      }
+    },
+    "number": {
+      "day_target_circuit_temp": {
+        "name": "Température de jour cible"
+      },
+      "fuel_calorific_value": {
+        "name": "Pouvoir calorifique du combustible",
+        "unit_of_measurement": "kWh/kg"
+      },
+      "fuzzy_logic_max_power": {
+        "name": "Puissance maximale par logique floue"
+      },
+      "fuzzy_logic_min_power": {
+        "name": "Puissance minimale par logique floue"
+      },
+      "grate_mode_temp": {
+        "name": "Grate mode temperature"
+      },
+      "max_circuit_temp": {
+        "name": "Température maximale du circuit"
+      },
+      "max_heating_temp": {
+        "name": "Température maximale de chauffage"
+      },
+      "max_mixer_temp": {
+        "name": "Température maximale du mélangeur"
+      },
+      "min_circuit_temp": {
+        "name": "Température minimale du circuit"
+      },
+      "min_heating_temp": {
+        "name": "Température minimale de chauffage"
+      },
+      "min_mixer_temp": {
+        "name": "Température minimale du mélangeur"
+      },
+      "night_target_circuit_temp": {
+        "name": "Température de nuit cible"
+      },
+      "target_circuit_temp": {
+        "name": "Température de circuit cible"
+      },
+      "target_heating_temp": {
+        "name": "Température de chauffage cible"
+      },
+      "target_mixer_temp": {
+        "name": "Température de mélangeur cible"
+      }
+    },
+    "select": {
+      "mixer_work_mode": {
+        "name": "Mode travail",
+        "state": {
+          "heated_floor": "Plancher chauffant",
+          "heating": "En chauffe",
+          "off": "Off",
+          "pump_only": "Pompe seulement"
+        }
+      },
+      "summer_mode": {
+        "name": "Mode été",
+        "state": {
+          "auto": "Auto",
+          "summer": "Été",
+          "winter": "Hiver"
+        }
+      }
+    },
+    "sensor": {
+      "boiler_load": {
+        "name": "Charge de la chaudière"
+      },
+      "boiler_power": {
+        "name": "Puissance de la chaudière"
+      },
+      "circuit_target_temp": {
+        "name": "Temperature cible du circuit"
+      },
+      "circuit_temp": {
+        "name": "Température du circuit"
+      },
+      "connected_modules": {
+        "name": "Modules connectés",
+        "state_attributes": {
+          "ecolambda": {
+            "name": "Version du logiciel ecoLAMBDA"
+          },
+          "ecoster": {
+            "name": "Version du logiciel ecoSTER"
+          },
+          "module_a": {
+            "name": "Version du logiciel du module A"
+          },
+          "module_b": {
+            "name": "Version du logiciel du module B"
+          },
+          "module_c": {
+            "name": "Version du logiciel du module C"
+          },
+          "panel": {
+            "name": "Version du logiciel du panneauPanel"
+          }
+        }
+      },
+      "ecomax_state": {
+        "name": "Etat",
+        "state": {
+          "alert": "Alerte",
+          "burning_off": "Brulage",
+          "heating": "Chauffe",
+          "idle": "Inactif",
+          "kindling": "Allumage",
+          "off": "Off",
+          "paused": "Pause",
+          "stabilization": "Ventilation",
+          "standby": "En attente",
+          "unknown": "Inconnu"
+        },
+        "state_attributes": {
+          "numeric_state": {
+            "name": "Etat numérique"
+          }
+        }
+      },
+      "exhaust_temp": {
+        "name": "Température des fumées"
+      },
+      "fan_power": {
+        "name": "Puissence du ventilateur"
+      },
+      "feeder_temp": {
+        "name": "Température de l'alimentation"
+      },
+      "fireplace_temp": {
+        "name": "Température du foyer"
+      },
+      "flame_intensity": {
+        "name": "Intensité des flammes"
+      },
+      "fuel_consumption": {
+        "name": "Consommation de combustible",
+        "unit_of_measurement": "kg/h"
+      },
+      "fuel_level": {
+        "name": "Niveau de combustible"
+      },
+      "heating_target": {
+        "name": "Température de chauffage cible"
+      },
+      "heating_temp": {
+        "name": "Température de chauffage"
+      },
+      "lower_buffer_temp": {
+        "name": "Température du ballon bas"
+      },
+      "lower_solar_temp": {
+        "name": "Température solaire bas"
+      },
+      "mixer_target_temp": {
+        "name": "Température du mélangeur cible"
+      },
+      "mixer_temp": {
+        "name": "Température du mélanger"
+      },
+      "outside_temp": {
+        "name": "Température extérieure"
+      },
+      "oxygen_level": {
+        "name": "Niveau d'oxygène"
+      },
+      "return_temp": {
+        "name": "Température de retour"
+      },
+      "service_password": {
+        "name": "Mot de passe de service"
+      },
+      "total_fuel_burned": {
+        "name": "Total du combustible brûlé",
+        "state_attributes": {
+          "burned_since_last_update": {
+            "name": "Brûlé depuis la dernière mise à jour, g"
+          }
+        }
+      },
+      "uid": {
+        "name": "UID"
+      },
+      "upper_buffer_temp": {
+        "name": "Température du ballon haut"
+      },
+      "upper_solar_temp": {
+        "name": "Température solaire haute"
+      },
+      "water_heater_target": {
+        "name": "Température du chauffe eau cible"
+      },
+      "water_heater_temp": {
+        "name": "Température du chauffe eauw"
+      }
+    },
+    "switch": {
+      "controller_switch": {
+        "name": "Controller switch"
+      },
+      "disable_pump_on_thermostat": {
+        "name": "Désactiver la pompe du thermostat"
+      },
+      "enable_circuit": {
+        "name": "Activer le circuit"
+      },
+      "enable_in_summer_mode": {
+        "name": "Activer en mode été"
+      },
+      "fuzzy_logic_switch": {
+        "name": "Fuzzy logic switch"
+      },
+      "heating_schedule_switch": {
+        "name": "Commutateur de programmation de chauffage"
+      },
+      "water_heater_disinfection_switch": {
+        "name": "Commutateur de désinfection du chauffe eau"
+      },
+      "water_heater_pump_switch": {
+        "name": "Commutateur de la pompe du chauffe-eau"
+      },
+      "water_heater_schedule_switch": {
+        "name": "Commutateur de programmation du chauffe-eau"
+      },
+      "weather_control_switch": {
+        "name": "Commutateur de contrôle de la météo"
+      }
+    },
+    "water_heater": {
+      "indirect_water_heater": {
+        "name": "Indirect water heater"
+      }
+    }
+  },
+  "exceptions": {
+    "connection_timeout": {
+      "message": "Le délai d'attente a expiré lors de la tentative de connexion ({connection})"
+    },
+    "device_disconnected": {
+      "message": "The selected device was disconnected ({device})"
+    },
+    "device_not_found": {
+      "message": "L'appareil demandé n'a pas été trouvé ({device})"
+    },
+    "device_not_ready": {
+      "message": "L'appareil n'est pas prêt ({device})"
+    },
+    "entity_not_found": {
+      "message": "The selected entity \"{entity}\" was not found on the device ({device})"
+    },
+    "invalid_parameter_value": {
+      "message": "Valeur {value} invalide pour le paramètre \"{parameter}\""
+    },
+    "invalid_schedule_interval": {
+      "message": "Interval sélectionné invalide pour \"{schedule}\". De {start} à {end}."
+    },
+    "parameter_not_found": {
+      "message": "Le paramètre \"{parameter}\" demandé n'a pas été trouvé ({device})"
+    },
+    "parameter_not_found_with_suggestion": {
+      "message": "Requested parameter \"{parameter}\" not found, did you mean \"{suggestion}\"? ({device})"
+    },
+    "property_not_writable": {
+      "message": "Impossible de modifier la propriété \"{property}\" en lecture seule"
+    },
+    "schedule_not_found": {
+      "message": "La programmation \"{schedule}\" demandée n'a pas été trouvée ({device})"
+    },
+    "set_parameter_timeout": {
+      "message": "La définition d'un paramètre \"{parameter}\" a expiré"
+    },
+    "unsupported_device": {
+      "message": "The selected device is invalid or not supported ({device})"
+    }
+  },
+  "options": {
+    "abort": {
+      "entry_not_ready": "Config entry not ready, please wait and try again.",
+      "no_entities_to_add": "No entities to add, all available entities have been added already.",
+      "no_entities_to_edit_or_remove": "No entities to edit or remove, you'll need to add some first."
+    },
+    "step": {
+      "add_entity": {
+        "data": {
+          "source_device": "Source device"
+        },
+        "title": "Select a source device"
+      },
+      "edit_entity": {
+        "data": {
+          "entity_id": "Entity"
+        },
+        "title": "Select an entity to edit"
+      },
+      "entity_details": {
+        "data": {
+          "device_class": "Device class",
+          "key": "Key",
+          "mode": "Mode",
+          "name": "Name",
+          "state_class": "State class",
+          "unit_of_measurement": "Unit of measurement",
+          "update_interval": "Update interval"
+        },
+        "title": "Edit {platform} details"
+      },
+      "entity_type": {
+        "menu_options": {
+          "add_binary_sensor": "Binary sensor",
+          "add_number": "Number",
+          "add_sensor": "Sensor",
+          "add_switch": "Switch"
+        },
+        "title": "Select entity type"
+      },
+      "init": {
+        "menu_options": {
+          "add_entity": "Add a new entity",
+          "edit_entity": "Edit an entity",
+          "rediscover_devices": "Rediscover connected devices",
+          "remove_entity": "Remove an entity"
+        }
+      },
+      "remove_entity": {
+        "data": {
+          "entity_id": "Entity"
+        },
+        "title": "Select an entity to remove"
+      }
+    }
+  },
+  "selector": {
+    "number_mode": {
+      "options": {
+        "auto": "Auto",
+        "box": "Box",
+        "slider": "Slider"
+      }
+    },
+    "preset": {
+      "options": {
+        "day": "Jour",
+        "night": "Nuit"
+      }
+    },
+    "schedule_type": {
+      "options": {
+        "boiler_work": "Boiler",
+        "circulation_pump": "Circulation pump",
+        "heating": "Chauffage",
+        "water_heater": "Chauffe-eau"
+      }
+    },
+    "weekdays": {
+      "options": {
+        "friday": "Vendredi",
+        "monday": "Lundi",
+        "saturday": "Samedi",
+        "sunday": "Dimanche",
+        "thursday": "Jeudi",
+        "tuesday": "Mardi",
+        "wednesday": "Vendredi"
+      }
+    }
+  },
+  "services": {
+    "calibrate_meter": {
+      "description": "Permet de calibrer le capteur en préréglant sa valeur.",
+      "fields": {
+        "value": {
+          "description": "Calibre le capteur pour cette valeur.",
+          "name": "Valeur"
+        }
+      },
+      "name": "Calibration du capteur"
+    },
+    "get_parameter": {
+      "description": "Obtient le paramètre de l'appareil.",
+      "fields": {
+        "device_id": {
+          "description": "Device to get parameter from.",
+          "name": "Device"
+        },
+        "name": {
+          "description": "Nom du paramètre",
+          "name": "Nom"
+        }
+      },
+      "name": "Obtenir un paramètre"
+    },
+    "get_schedule": {
+      "description": "Permet d'obtenir la programmation de l'appareil.",
+      "fields": {
+        "device_id": {
+          "description": "Device to get schedule from.",
+          "name": "Device"
+        },
+        "type": {
+          "description": "Type de programmation",
+          "name": "Type"
+        },
+        "weekdays": {
+          "description": "Jours de la semaine pour lesquels obtenir la programmation.",
+          "name": "Jour de la semaine"
+        }
+      },
+      "name": "Obtenir la programmation"
+    },
+    "reset_meter": {
+      "description": "Réinitialise la valeur du capteur",
+      "name": "Réinitialisation de capteur"
+    },
+    "set_parameter": {
+      "description": "Définie la valeur du capteur.",
+      "fields": {
+        "device_id": {
+          "description": "Device to set parameter for.",
+          "name": "Device"
+        },
+        "name": {
+          "description": "Nom du paramètre",
+          "name": "Nom"
+        },
+        "value": {
+          "description": "Valeur à laquelle le paramètre sera défini.",
+          "name": "Valeur"
+        }
+      },
+      "name": "Définir un paramètre"
+    },
+    "set_schedule": {
+      "description": "Définit la programmation de l'appareil.",
+      "fields": {
+        "device_id": {
+          "description": "Device to set schedule for.",
+          "name": "Device"
+        },
+        "end_time": {
+          "description": "Heure à laquelle l'état programmé sera effacé.",
+          "name": "Heure de fin"
+        },
+        "preset": {
+          "description": "Prédéfini à l'heure programmée.",
+          "name": "Préréglage"
+        },
+        "start_time": {
+          "description": "Heure à laquelle l'état programmé sera défini.",
+          "name": "Heure de début"
+        },
+        "type": {
+          "description": "Type de programmation.",
+          "name": "Type"
+        },
+        "weekdays": {
+          "description": "Jours de la semaine pour lesquels les horaires doivent être définis.",
+          "name": "Jours de la semaine"
+        }
+      },
+      "name": "Définir la programmation"
+    }
+  },
+  "system_health": {
+    "info": {
+      "connected_since": "Connected since",
+      "connection_losses": "Connection losses",
+      "custom_entities": "Custom entities",
+      "failed_frames": "Failed frames",
+      "failure_rate": "Failure rate",
+      "pyplumio_version": "PyPlumIO version",
+      "received_frames": "Received frames",
+      "sent_frames": "Sent frames"
+    }
+  }
+}

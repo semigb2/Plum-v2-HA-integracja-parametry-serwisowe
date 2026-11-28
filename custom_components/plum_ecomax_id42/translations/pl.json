@@ -1,0 +1,770 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "Urządzenie jest już skonfigurowane",
+      "discovery_failed": "Nie można zakończyć wykrywania modułu",
+      "no_devices_found": "Nie znaleziono żadnych urządzeń w sieci",
+      "unsupported_product": "Nieobsługiwany produkt"
+    },
+    "error": {
+      "cannot_connect": "Nie udało się połączyć",
+      "timeout_connect": "Limit czasu nawiązania połączenia",
+      "unknown": "Niespodziewany błąd"
+    },
+    "progress": {
+      "discover_modules": "Wykrywanie modułów dla {model}...",
+      "identify_device": "Sprawdzanie modelu urządzenia..."
+    },
+    "step": {
+      "serial": {
+        "data": {
+          "baudrate": "Szybkość transmisji",
+          "device": "Ścieżka urządzenia"
+        },
+        "title": "Serial settings"
+      },
+      "tcp": {
+        "data": {
+          "host": "Host",
+          "port": "Port"
+        },
+        "title": "Network settings"
+      },
+      "user": {
+        "menu_options": {
+          "serial": "Połącz przez port szeregowy (RS-485)",
+          "tcp": "Połącz przez sieć (TCP)"
+        },
+        "title": "Choose a connection type"
+      }
+    }
+  },
+  "device": {
+    "circuit": {
+      "name": "{device_name} Obwod {mixer_number}"
+    },
+    "mixer": {
+      "name": "{device_name} Mieszacz {mixer_number}"
+    },
+    "thermostat": {
+      "name": "{device_name} Termostat {thermostat_number}"
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "alert": {
+        "name": "Alarm"
+      },
+      "circuit_pump": {
+        "name": "Pompa obiegowa"
+      },
+      "circulation_pump": {
+        "name": "Pompa cyrkulacyjna"
+      },
+      "connection_status": {
+        "name": "Status połączenia"
+      },
+      "exhaust_fan": {
+        "name": "Wentylator wyciągowy"
+      },
+      "fan": {
+        "name": "Wentylator"
+      },
+      "feeder": {
+        "name": "Podajnik"
+      },
+      "fireplace_pump": {
+        "name": "Pompa kominkowa"
+      },
+      "heating_pump": {
+        "name": "Pompa CO"
+      },
+      "lighter": {
+        "name": "Zapalarka"
+      },
+      "mixer_pump": {
+        "name": "Pompa mieszacza"
+      },
+      "solar_pump": {
+        "name": "Pompa solarna"
+      },
+      "water_heater_pump": {
+        "name": "Pompa CWU"
+      }
+    },
+    "climate": {
+      "thermostat": {
+        "name": "Termostat",
+        "state_attributes": {
+          "preset_mode": {
+            "state": {
+              "airing": "Wietrzenie",
+              "antifreeze": "Przeciwzamarzanie",
+              "holidays": "Wakacje",
+              "party": "Impreza",
+              "schedule": "Harmonogram"
+            }
+          }
+        }
+      }
+    },
+    "number": {
+      "day_target_circuit_temp": {
+        "name": "Temperatura zadana dzień"
+      },
+      "fuel_calorific_value": {
+        "name": "Kaloryczność paliwa",
+        "unit_of_measurement": "kWh/kg"
+      },
+      "fuzzy_logic_max_power": {
+        "name": "Max. moc kotła FL"
+      },
+      "fuzzy_logic_min_power": {
+        "name": "Min. moc kotła FL"
+      },
+      "grate_mode_temp": {
+        "name": "Temperatura trybu rusztu"
+      },
+      "max_circuit_temp": {
+        "name": "Max. temperatura obiegu"
+      },
+      "max_heating_temp": {
+        "name": "Max. temperatura kotła"
+      },
+      "max_mixer_temp": {
+        "name": "Max. temperatura  mieszacza"
+      },
+      "min_circuit_temp": {
+        "name": "Min. temperatura obiegu"
+      },
+      "min_heating_temp": {
+        "name": "Min. temperatura kotła"
+      },
+      "min_mixer_temp": {
+        "name": "Min. temperatura mieszacza"
+      },
+      "night_target_circuit_temp": {
+        "name": "Temperatura zadana noc"
+      },
+      "target_circuit_temp": {
+        "name": "Temperatura zadana obiegu"
+      },
+      "target_heating_temp": {
+        "name": "Temperatura zadana kotła"
+      },
+      "target_mixer_temp": {
+        "name": "Temperatura zadana mieszacza"
+      },
+      "airflow_power_100": {
+        "name": "Nadmuch przy 100% mocy"
+      },
+      "airflow_power_50": {
+        "name": "Nadmuch przy 50% mocy"
+      },
+      "airflow_power_30": {
+        "name": "Nadmuch przy 30% mocy"
+      },
+      "boiler_power_100": {
+        "name": "Maksymalna moc palnika"
+      },
+      "boiler_power_50": {
+        "name": "Pośrednia moc palnika"
+      },
+      "boiler_power_30": {
+        "name": "Minimalna moc palnika"
+      },
+      "fuel_feeding_work_100": {
+        "name": "Czas podawania przy 100% mocy"
+      },
+      "fuel_feeding_work_50": {
+        "name": "Czas podawania przy 50% mocy"
+      },
+      "fuel_feeding_work_30": {
+        "name": "Czas podawania przy 30% mocy"
+      },
+      "fuel_feeding_pause_100": {
+        "name": "Przerwa podawania przy 100% mocy"
+      },
+      "fuel_feeding_pause_50": {
+        "name": "Przerwa podawania przy 50% mocy"
+      },
+      "fuel_feeding_pause_30": {
+        "name": "Przerwa podawania przy 30% mocy"
+      },
+      "cycle_duration": {
+        "name": "Czas cyklu pracy"
+      },
+      "h2_hysteresis": {
+        "name": "Histereza H2"
+      },
+      "h1_hysteresis": {
+        "name": "Histereza H1"
+      },
+      "heating_hysteresis": {
+        "name": "Histereza kotła"
+      },
+      "min_boiler_power": {
+        "name": "Dolna granica mocy kotła"
+      },
+      "max_boiler_power": {
+        "name": "Górna granica mocy kotła"
+      },
+      "min_fan_power": {
+        "name": "Minimalna moc wentylatora"
+      },
+      "max_fan_power": {
+        "name": "Maksymalna moc wentylatora"
+      },
+      "min_fan_boiler_power": {
+        "name": "Dolna granica nadmuchu kotła"
+      },
+      "max_fan_boiler_power": {
+        "name": "Górna granica nadmuchu kotła"
+      },
+      "fan_power_gain": {
+        "name": "Wzmocnienie nadmuchu"
+      },
+      "reduction_airflow_temp": {
+        "name": "Temperatura redukcji nadmuchu"
+      },
+      "airflow_correction_100": {
+        "name": "Korekta nadmuchu 100%"
+      },
+      "airflow_correction_50": {
+        "name": "Korekta nadmuchu 50%"
+      },
+      "airflow_correction_30": {
+        "name": "Korekta nadmuchu 30%"
+      },
+      "feeder_correction_100": {
+        "name": "Korekta podawania 100%"
+      },
+      "feeder_correction_50": {
+        "name": "Korekta podawania 50%"
+      },
+      "feeder_correction_30": {
+        "name": "Korekta podawania 30%"
+      },
+      "kindling_airflow_power": {
+        "name": "Nadmuch rozpalania"
+      },
+      "kindling_low_airflow_power": {
+        "name": "Mały nadmuch rozpalania"
+      },
+      "kindling_airflow_delay": {
+        "name": "Opóźnienie nadmuchu rozpalania"
+      },
+      "kindling_test_time": {
+        "name": "Czas testu rozpalania"
+      },
+      "kindling_feeder_dose": {
+        "name": "Dawka paliwa rozpalania"
+      },
+      "kindling_time": {
+        "name": "Czas rozpalania"
+      },
+      "warming_up_time": {
+        "name": "Czas rozgrzewania"
+      },
+      "kindling_finish_exhaust_temp": {
+        "name": "Temperatura spalin kończąca rozpalanie"
+      },
+      "kindling_finish_threshold_temp": {
+        "name": "Temperatura progowa końca rozpalania"
+      },
+      "kindling_fumes_delta_temp": {
+        "name": "Przyrost temperatury spalin rozpalania"
+      },
+      "kindling_delta_temp": {
+        "name": "Przyrost temperatury rozpalania"
+      },
+      "kindling_min_power_time": {
+        "name": "Czas minimalnej mocy rozpalania"
+      },
+      "stabilization_time": {
+        "name": "Czas stabilizacji"
+      },
+      "stabilization_airflow_power": {
+        "name": "Nadmuch stabilizacji"
+      },
+      "supervision_feeder_work": {
+        "name": "Czas podawania w nadzorze"
+      },
+      "supervision_feeder_dose": {
+        "name": "Dawka paliwa w nadzorze"
+      },
+      "supervision_feeder_pause": {
+        "name": "Przerwa podawania w nadzorze"
+      },
+      "supervision_cycle_duration": {
+        "name": "Czas cyklu nadzoru"
+      },
+      "supervision_airflow_power": {
+        "name": "Nadmuch nadzoru"
+      },
+      "supervision_fan_pause": {
+        "name": "Przerwa wentylatora w nadzorze"
+      },
+      "supervision_fan_work": {
+        "name": "Czas wentylatora w nadzorze"
+      },
+      "burning_off_max_time": {
+        "name": "Maksymalny czas wygaszania"
+      },
+      "burning_off_min_time": {
+        "name": "Minimalny czas wygaszania"
+      },
+      "burning_off_airflow_power": {
+        "name": "Nadmuch wygaszania"
+      },
+      "start_burning_off": {
+        "name": "Próg rozpoczęcia wygaszania"
+      },
+      "stop_burning_off": {
+        "name": "Próg zakończenia wygaszania"
+      },
+      "cleaning_airflow_power": {
+        "name": "Nadmuch czyszczenia"
+      },
+      "max_fuel_flow": {
+        "name": "Wydajność podajnika — maksymalny przepływ paliwa"
+      },
+      "fuel_detection_time": {
+        "name": "Czas wykrywania braku paliwa"
+      },
+      "fuel_detection_exhaust_temp": {
+        "name": "Temperatura spalin wykrywania braku paliwa"
+      }
+    },
+    "select": {
+      "mixer_work_mode": {
+        "name": "Obsługa mieszacza",
+        "state": {
+          "heated_floor": "Grzanie podłogowe",
+          "heating": "Grzanie CO",
+          "off": "Wyłączony",
+          "pump_only": "Tylko pompa"
+        }
+      },
+      "summer_mode": {
+        "name": "Tryb letni",
+        "state": {
+          "auto": "Auto",
+          "summer": "Lato",
+          "winter": "Zima"
+        }
+      }
+    },
+    "sensor": {
+      "boiler_load": {
+        "name": "Poziom obciążenia kotła"
+      },
+      "boiler_power": {
+        "name": "Moc kotła"
+      },
+      "circuit_target_temp": {
+        "name": "Temperatura zadana obiegu"
+      },
+      "circuit_temp": {
+        "name": "Temperatura obiegu"
+      },
+      "connected_modules": {
+        "name": "Connected modules",
+        "state_attributes": {
+          "ecolambda": {
+            "name": "Wersja oprogramowania ecoLAMBDA"
+          },
+          "ecoster": {
+            "name": "Wersja oprogramowania ecoSTER"
+          },
+          "module_a": {
+            "name": "Wersja oprogramowania Module A"
+          },
+          "module_b": {
+            "name": "Wersja oprogramowania Module B"
+          },
+          "module_c": {
+            "name": "Wersja oprogramowania Module C"
+          },
+          "panel": {
+            "name": "Wersja oprogramowania Panel"
+          }
+        }
+      },
+      "ecomax_state": {
+        "name": "Tryb",
+        "state": {
+          "alert": "Alarm",
+          "burning_off": "Wygaszanie",
+          "heating": "Praca",
+          "idle": "Bezczynny",
+          "kindling": "Rozpalanie",
+          "off": "Wyłączony",
+          "paused": "Nadzór",
+          "stabilization": "Stabilizacja",
+          "standby": "Czuwanie",
+          "unknown": "Nieznany"
+        },
+        "state_attributes": {
+          "numeric_state": {
+            "name": "Numeric state"
+          }
+        }
+      },
+      "exhaust_temp": {
+        "name": "Temperatura spalin"
+      },
+      "fan_power": {
+        "name": "Moc wentylatora"
+      },
+      "feeder_temp": {
+        "name": "Temperatura podajnika"
+      },
+      "fireplace_temp": {
+        "name": "Temperatura kominkowa"
+      },
+      "flame_intensity": {
+        "name": "Intensywność płomienia"
+      },
+      "fuel_consumption": {
+        "name": "Zużycie paliwa",
+        "unit_of_measurement": "kg/h"
+      },
+      "fuel_level": {
+        "name": "Poziom paliwa"
+      },
+      "heating_target": {
+        "name": "Temperatura zadana CO"
+      },
+      "heating_temp": {
+        "name": "Temperatura CO"
+      },
+      "lower_buffer_temp": {
+        "name": "Temperatura dolna bufora"
+      },
+      "lower_solar_temp": {
+        "name": "Temperatura dolna solarny"
+      },
+      "mixer_target_temp": {
+        "name": "Temperatura zadana mieszacza"
+      },
+      "mixer_temp": {
+        "name": "Temperatura mieszacza"
+      },
+      "outside_temp": {
+        "name": "Temperatura na zewnątrz"
+      },
+      "oxygen_level": {
+        "name": "Poziom tlenu"
+      },
+      "return_temp": {
+        "name": "Temperatura powrotu"
+      },
+      "service_password": {
+        "name": "Hasło serwisowe"
+      },
+      "total_fuel_burned": {
+        "name": "Spalone paliwo",
+        "state_attributes": {
+          "burned_since_last_update": {
+            "name": "Burned since last update, g"
+          }
+        }
+      },
+      "uid": {
+        "name": "UID"
+      },
+      "upper_buffer_temp": {
+        "name": "Temperatura górna bufora"
+      },
+      "upper_solar_temp": {
+        "name": "Temperatura górna solarny"
+      },
+      "water_heater_target": {
+        "name": "Temperatura zadana CWU"
+      },
+      "water_heater_temp": {
+        "name": "Temperatura CWU"
+      },
+      "service_parameter_table": {
+        "name": "Tabela parametrów serwisowych"
+      }
+    },
+    "switch": {
+      "controller_switch": {
+        "name": "Włącznik kotła"
+      },
+      "disable_pump_on_thermostat": {
+        "name": "Blokada pompy od termostatu"
+      },
+      "enable_circuit": {
+        "name": "Obsługa obiegu"
+      },
+      "enable_in_summer_mode": {
+        "name": "Praca w trybie letnim"
+      },
+      "fuzzy_logic_switch": {
+        "name": "Przełącznik Fuzzy Logic"
+      },
+      "heating_schedule_switch": {
+        "name": "Harmonogram CO"
+      },
+      "water_heater_disinfection_switch": {
+        "name": "Dezynfekcja zasobnika CWU"
+      },
+      "water_heater_pump_switch": {
+        "name": "Przełącznik pompy CWU"
+      },
+      "water_heater_schedule_switch": {
+        "name": "Harmonogram CWU"
+      },
+      "weather_control_switch": {
+        "name": "Sterowanie pogodowe"
+      }
+    },
+    "water_heater": {
+      "indirect_water_heater": {
+        "name": "CWU"
+      }
+    }
+  },
+  "exceptions": {
+    "connection_timeout": {
+      "message": "Timed out while trying to connect ({connection})"
+    },
+    "device_disconnected": {
+      "message": "The selected device was disconnected ({device})"
+    },
+    "device_not_found": {
+      "message": "Requested device not found ({device})"
+    },
+    "device_not_ready": {
+      "message": "Device not ready ({device})"
+    },
+    "entity_not_found": {
+      "message": "The selected entity \"{entity}\" was not found on the device ({device})"
+    },
+    "invalid_parameter_value": {
+      "message": "Invalid value \"{value}\" for the \"{parameter}\" parameter"
+    },
+    "invalid_schedule_interval": {
+      "message": "Invalid interval for \"{schedule}\". Got {start} to {end}."
+    },
+    "parameter_not_found": {
+      "message": "Requested \"{parameter}\" parameter not found ({device})"
+    },
+    "parameter_not_found_with_suggestion": {
+      "message": "Requested parameter \"{parameter}\" not found, did you mean \"{suggestion}\"? ({device})"
+    },
+    "property_not_writable": {
+      "message": "Cannot change read-only \"{property}\" property"
+    },
+    "schedule_not_found": {
+      "message": "Requested schedule \"{schedule}\" not found ({device})"
+    },
+    "set_parameter_timeout": {
+      "message": "Request to set a \"{parameter}\" parameter timed out"
+    },
+    "unsupported_device": {
+      "message": "The selected device is invalid or not supported ({device})"
+    }
+  },
+  "options": {
+    "abort": {
+      "entry_not_ready": "Config entry not ready, please wait and try again.",
+      "no_entities_to_add": "No entities to add, all available entities have been added already.",
+      "no_entities_to_edit_or_remove": "No entities to edit or remove, you'll need to add some first."
+    },
+    "step": {
+      "add_entity": {
+        "data": {
+          "source_device": "Source device"
+        },
+        "title": "Select a source device"
+      },
+      "edit_entity": {
+        "data": {
+          "entity_id": "Entity"
+        },
+        "title": "Select an entity to edit"
+      },
+      "entity_details": {
+        "data": {
+          "device_class": "Device class",
+          "key": "Key",
+          "mode": "Mode",
+          "name": "Name",
+          "state_class": "State class",
+          "unit_of_measurement": "Unit of measurement",
+          "update_interval": "Update interval"
+        },
+        "title": "Edit {platform} details"
+      },
+      "entity_type": {
+        "menu_options": {
+          "add_binary_sensor": "Binary sensor",
+          "add_number": "Number",
+          "add_sensor": "Sensor",
+          "add_switch": "Switch"
+        },
+        "title": "Select entity type"
+      },
+      "init": {
+        "menu_options": {
+          "add_entity": "Add a new entity",
+          "edit_entity": "Edit an entity",
+          "rediscover_devices": "Rediscover connected devices",
+          "remove_entity": "Remove an entity"
+        }
+      },
+      "remove_entity": {
+        "data": {
+          "entity_id": "Entity"
+        },
+        "title": "Select an entity to remove"
+      }
+    }
+  },
+  "selector": {
+    "number_mode": {
+      "options": {
+        "auto": "Auto",
+        "box": "Box",
+        "slider": "Slider"
+      }
+    },
+    "preset": {
+      "options": {
+        "day": "Dzień",
+        "night": "Noc"
+      }
+    },
+    "schedule_type": {
+      "options": {
+        "boiler_work": "Boiler",
+        "circulation_pump": "Circulation pump",
+        "heating": "Grzanie CO",
+        "water_heater": "Grzanie CWU"
+      }
+    },
+    "weekdays": {
+      "options": {
+        "friday": "Piątek",
+        "monday": "Poniedziałek",
+        "saturday": "Sobota",
+        "sunday": "Niedziela",
+        "thursday": "Czwartek",
+        "tuesday": "Wtorek",
+        "wednesday": "Środa"
+      }
+    }
+  },
+  "services": {
+    "calibrate_meter": {
+      "description": "Umożliwia kalibrację licznika poprzez wstępne ustawienie jego wartości.",
+      "fields": {
+        "value": {
+          "description": "Ustaw licznik do zadanej wartości.",
+          "name": "Wartość"
+        }
+      },
+      "name": "Kalibracja licznika"
+    },
+    "get_parameter": {
+      "description": "Pobiera parametry urządzenia.",
+      "fields": {
+        "device_id": {
+          "description": "Device to get parameter from.",
+          "name": "Device"
+        },
+        "name": {
+          "description": "Nazwa parametru.",
+          "name": "Nazwa"
+        }
+      },
+      "name": "Pobierz parametr"
+    },
+    "get_schedule": {
+      "description": "Pobierz harmonogram urządzenia.",
+      "fields": {
+        "device_id": {
+          "description": "Device to get schedule from.",
+          "name": "Device"
+        },
+        "type": {
+          "description": "Typ harmonogramu.",
+          "name": "Typ"
+        },
+        "weekdays": {
+          "description": "Dni tygodnia dla których pobrać harmonogram.",
+          "name": "Dni tygodnia"
+        }
+      },
+      "name": "Pobierz harmonogram"
+    },
+    "reset_meter": {
+      "description": "Resetuje licznik.",
+      "name": "Reset licznika"
+    },
+    "set_parameter": {
+      "description": "Ustawia parametry urządzenia.",
+      "fields": {
+        "device_id": {
+          "description": "Device to set parameter for.",
+          "name": "Device"
+        },
+        "name": {
+          "description": "Nazwa parametru.",
+          "name": "Nazwa"
+        },
+        "value": {
+          "description": "Zadana wartość parametru.",
+          "name": "Wartość"
+        }
+      },
+      "name": "Ustaw parametr"
+    },
+    "set_schedule": {
+      "description": "Ustaw harmonogram urządzenia.",
+      "fields": {
+        "device_id": {
+          "description": "Device to set schedule for.",
+          "name": "Device"
+        },
+        "end_time": {
+          "description": "Czas w których nastaw ma zostać zakończony.",
+          "name": "Czas zakończenia"
+        },
+        "preset": {
+          "description": "Nastaw na zaplanowany czas.",
+          "name": "Nastaw"
+        },
+        "start_time": {
+          "description": "Czas w których nastaw ma zostać rozpoczęty.",
+          "name": "Czas startu"
+        },
+        "type": {
+          "description": "Typ harmonogramu.",
+          "name": "Typ"
+        },
+        "weekdays": {
+          "description": "Dni tygodnia dla których ustawić harmonogram.",
+          "name": "Dni tygodnia"
+        }
+      },
+      "name": "Ustaw harmonogram"
+    }
+  },
+  "system_health": {
+    "info": {
+      "connected_since": "Connected since",
+      "connection_losses": "Connection losses",
+      "custom_entities": "Custom entities",
+      "failed_frames": "Failed frames",
+      "failure_rate": "Failure rate",
+      "pyplumio_version": "PyPlumIO version",
+      "received_frames": "Received frames",
+      "sent_frames": "Sent frames"
+    }
+  }
+}
