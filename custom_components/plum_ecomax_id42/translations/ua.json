@@ -1,0 +1,587 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "Пристрій уже налаштовано",
+      "discovery_failed": "Помилка виявлення модулів",
+      "no_devices_found": "Пристрої не виявлено",
+      "unsupported_product": "Контролер не підтримується"
+    },
+    "error": {
+      "cannot_connect": "Не вдалося підключитися",
+      "timeout_connect": "Час очікування встановлення з’єднання",
+      "unknown": "Неочікувана помилка"
+    },
+    "progress": {
+      "discover_modules": "Виявляємо підключені до {model} модулі...",
+      "identify_device": "Визначаємо модель контролера..."
+    },
+    "step": {
+      "serial": {
+        "data": {
+          "baudrate": "Швидкість передачі",
+          "device": "Шлях пристрою"
+        },
+        "title": "Serial settings"
+      },
+      "tcp": {
+        "data": {
+          "host": "Хост",
+          "port": "Порт"
+        },
+        "title": "Network settings"
+      },
+      "user": {
+        "menu_options": {
+          "serial": "Підключитись через послідовний порт (RS-485)",
+          "tcp": "Підключитися через мережу (TCP)"
+        },
+        "title": "Choose a connection type"
+      }
+    }
+  },
+  "device": {
+    "circuit": {
+      "name": "{device_name} Контур {mixer_number}"
+    },
+    "mixer": {
+      "name": "{device_name} Міксер {mixer_number}"
+    },
+    "thermostat": {
+      "name": "{device_name} Термостат {thermostat_number}"
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "alert": {
+        "name": "Alert"
+      },
+      "circuit_pump": {
+        "name": "Circuit pump"
+      },
+      "circulation_pump": {
+        "name": "Circulation pump"
+      },
+      "connection_status": {
+        "name": "Connection status"
+      },
+      "exhaust_fan": {
+        "name": "Exhaust fan"
+      },
+      "fan": {
+        "name": "Fan"
+      },
+      "feeder": {
+        "name": "Feeder"
+      },
+      "fireplace_pump": {
+        "name": "Fireplace pump"
+      },
+      "heating_pump": {
+        "name": "Heating pump"
+      },
+      "lighter": {
+        "name": "Lighter"
+      },
+      "mixer_pump": {
+        "name": "Mixer pump"
+      },
+      "solar_pump": {
+        "name": "Solar pump"
+      },
+      "water_heater_pump": {
+        "name": "Water heater pump"
+      }
+    },
+    "climate": {
+      "thermostat": {
+        "name": "Thermostat",
+        "state_attributes": {
+          "preset_mode": {
+            "state": {
+              "airing": "Провітрювання",
+              "antifreeze": "Антизамерзання",
+              "holidays": "Відпустка",
+              "party": "Party",
+              "schedule": "Розклад"
+            }
+          }
+        }
+      }
+    },
+    "number": {
+      "day_target_circuit_temp": {
+        "name": "Day target circuit temperature"
+      },
+      "fuel_calorific_value": {
+        "name": "Fuel calorific value",
+        "unit_of_measurement": "кВтч/кг"
+      },
+      "fuzzy_logic_max_power": {
+        "name": "Fuzzy logic maximum power"
+      },
+      "fuzzy_logic_min_power": {
+        "name": "Fuzzy logic minimum power"
+      },
+      "grate_mode_temp": {
+        "name": "Grate mode temperature"
+      },
+      "max_circuit_temp": {
+        "name": "Maximum circuit temperature"
+      },
+      "max_heating_temp": {
+        "name": "Maximum heating temperature"
+      },
+      "max_mixer_temp": {
+        "name": "Maximum mixer temperature"
+      },
+      "min_circuit_temp": {
+        "name": "Minimum circuit temperature"
+      },
+      "min_heating_temp": {
+        "name": "Minimum heating temperature"
+      },
+      "min_mixer_temp": {
+        "name": "Minimum mixer temperature"
+      },
+      "night_target_circuit_temp": {
+        "name": "Night target circuit temperature"
+      },
+      "target_circuit_temp": {
+        "name": "Target circuit temperature"
+      },
+      "target_heating_temp": {
+        "name": "Target heating temperature"
+      },
+      "target_mixer_temp": {
+        "name": "Target mixer temperature"
+      }
+    },
+    "select": {
+      "mixer_work_mode": {
+        "name": "Режим роботи",
+        "state": {
+          "heated_floor": "Тепла підлога",
+          "heating": "Опалення",
+          "off": "Вимкнено",
+          "pump_only": "Тільки насос"
+        }
+      },
+      "summer_mode": {
+        "name": "Літній режим",
+        "state": {
+          "auto": "Авто",
+          "summer": "Літо",
+          "winter": "Зима"
+        }
+      }
+    },
+    "sensor": {
+      "boiler_load": {
+        "name": "Boiler load"
+      },
+      "boiler_power": {
+        "name": "Boiler power"
+      },
+      "circuit_target_temp": {
+        "name": "Circuit target temperature"
+      },
+      "circuit_temp": {
+        "name": "Circuit temperature"
+      },
+      "connected_modules": {
+        "name": "Connected modules",
+        "state_attributes": {
+          "ecolambda": {
+            "name": "ecoLAMBDA software version"
+          },
+          "ecoster": {
+            "name": "ecoSTER software version"
+          },
+          "module_a": {
+            "name": "Module A software version"
+          },
+          "module_b": {
+            "name": "Module B software version"
+          },
+          "module_c": {
+            "name": "Module C software version"
+          },
+          "panel": {
+            "name": "Panel software version"
+          }
+        }
+      },
+      "ecomax_state": {
+        "name": "State",
+        "state": {
+          "alert": "Тривога",
+          "burning_off": "Очищення",
+          "heating": "Нагрів",
+          "idle": "Застій",
+          "kindling": "Розпалювання",
+          "off": "Вимкнено",
+          "paused": "Підтримка",
+          "stabilization": "Роздув",
+          "standby": "Очікування",
+          "unknown": "Невідомо"
+        },
+        "state_attributes": {
+          "numeric_state": {
+            "name": "Numeric state"
+          }
+        }
+      },
+      "exhaust_temp": {
+        "name": "Exhaust temperature"
+      },
+      "fan_power": {
+        "name": "Fan power"
+      },
+      "feeder_temp": {
+        "name": "Feeder temperature"
+      },
+      "fireplace_temp": {
+        "name": "Fireplace temperature"
+      },
+      "flame_intensity": {
+        "name": "Flame intensity"
+      },
+      "fuel_consumption": {
+        "name": "Fuel consumption",
+        "unit_of_measurement": "kg/h"
+      },
+      "fuel_level": {
+        "name": "Fuel level"
+      },
+      "heating_target": {
+        "name": "Heating target temperature"
+      },
+      "heating_temp": {
+        "name": "Heating temperature"
+      },
+      "lower_buffer_temp": {
+        "name": "Lower buffer temperature"
+      },
+      "lower_solar_temp": {
+        "name": "Lower solar temperature"
+      },
+      "mixer_target_temp": {
+        "name": "Mixer target temperature"
+      },
+      "mixer_temp": {
+        "name": "Mixer temperature"
+      },
+      "outside_temp": {
+        "name": "Outside temperature"
+      },
+      "oxygen_level": {
+        "name": "Oxygen level"
+      },
+      "return_temp": {
+        "name": "Return temperature"
+      },
+      "service_password": {
+        "name": "Service password"
+      },
+      "total_fuel_burned": {
+        "name": "Total fuel burned",
+        "state_attributes": {
+          "burned_since_last_update": {
+            "name": "Burned since last update, g"
+          }
+        }
+      },
+      "uid": {
+        "name": "UID"
+      },
+      "upper_buffer_temp": {
+        "name": "Upper buffer temperature"
+      },
+      "upper_solar_temp": {
+        "name": "Upper solar temperature"
+      },
+      "water_heater_target": {
+        "name": "Water heater target temperature"
+      },
+      "water_heater_temp": {
+        "name": "Water heater temperature"
+      }
+    },
+    "switch": {
+      "controller_switch": {
+        "name": "Controller switch"
+      },
+      "disable_pump_on_thermostat": {
+        "name": "Disable pump on thermostat"
+      },
+      "enable_circuit": {
+        "name": "Enable circuit"
+      },
+      "enable_in_summer_mode": {
+        "name": "Enable in summer mode"
+      },
+      "fuzzy_logic_switch": {
+        "name": "Fuzzy logic switch"
+      },
+      "heating_schedule_switch": {
+        "name": "Heating schedule switch"
+      },
+      "water_heater_disinfection_switch": {
+        "name": "Water heater disinfection switch"
+      },
+      "water_heater_pump_switch": {
+        "name": "Water heater pump switch"
+      },
+      "water_heater_schedule_switch": {
+        "name": "Water heater schedule switch"
+      },
+      "weather_control_switch": {
+        "name": "Weather control switch"
+      }
+    },
+    "water_heater": {
+      "indirect_water_heater": {
+        "name": "Indirect water heater"
+      }
+    }
+  },
+  "exceptions": {
+    "connection_timeout": {
+      "message": "Timed out while trying to connect ({connection})"
+    },
+    "device_disconnected": {
+      "message": "The selected device was disconnected ({device})"
+    },
+    "device_not_found": {
+      "message": "Requested device not found ({device})"
+    },
+    "device_not_ready": {
+      "message": "Device not ready ({device})"
+    },
+    "entity_not_found": {
+      "message": "The selected entity \"{entity}\" was not found on the device ({device})"
+    },
+    "invalid_parameter_value": {
+      "message": "Invalid value \"{value}\" for the \"{parameter}\" parameter"
+    },
+    "invalid_schedule_interval": {
+      "message": "Invalid interval for \"{schedule}\". Got {start} to {end}."
+    },
+    "parameter_not_found": {
+      "message": "Requested \"{parameter}\" parameter not found ({device})"
+    },
+    "parameter_not_found_with_suggestion": {
+      "message": "Requested parameter \"{parameter}\" not found, did you mean \"{suggestion}\"? ({device})"
+    },
+    "property_not_writable": {
+      "message": "Cannot change read-only \"{property}\" property"
+    },
+    "schedule_not_found": {
+      "message": "Requested schedule \"{schedule}\" not found ({device})"
+    },
+    "set_parameter_timeout": {
+      "message": "Request to set a \"{parameter}\" parameter timed out"
+    },
+    "unsupported_device": {
+      "message": "The selected device is invalid or not supported ({device})"
+    }
+  },
+  "options": {
+    "abort": {
+      "entry_not_ready": "Config entry not ready, please wait and try again.",
+      "no_entities_to_add": "No entities to add, all available entities have been added already.",
+      "no_entities_to_edit_or_remove": "No entities to edit or remove, you'll need to add some first."
+    },
+    "step": {
+      "add_entity": {
+        "data": {
+          "source_device": "Source device"
+        },
+        "title": "Select a source device"
+      },
+      "edit_entity": {
+        "data": {
+          "entity_id": "Entity"
+        },
+        "title": "Select an entity to edit"
+      },
+      "entity_details": {
+        "data": {
+          "device_class": "Device class",
+          "key": "Key",
+          "mode": "Mode",
+          "name": "Name",
+          "state_class": "State class",
+          "unit_of_measurement": "Unit of measurement",
+          "update_interval": "Update interval"
+        },
+        "title": "Edit {platform} details"
+      },
+      "entity_type": {
+        "menu_options": {
+          "add_binary_sensor": "Binary sensor",
+          "add_number": "Number",
+          "add_sensor": "Sensor",
+          "add_switch": "Switch"
+        },
+        "title": "Select entity type"
+      },
+      "init": {
+        "menu_options": {
+          "add_entity": "Add a new entity",
+          "edit_entity": "Edit an entity",
+          "rediscover_devices": "Rediscover connected devices",
+          "remove_entity": "Remove an entity"
+        }
+      },
+      "remove_entity": {
+        "data": {
+          "entity_id": "Entity"
+        },
+        "title": "Select an entity to remove"
+      }
+    }
+  },
+  "selector": {
+    "number_mode": {
+      "options": {
+        "auto": "Auto",
+        "box": "Box",
+        "slider": "Slider"
+      }
+    },
+    "preset": {
+      "options": {
+        "day": "Day",
+        "night": "Night"
+      }
+    },
+    "schedule_type": {
+      "options": {
+        "boiler_work": "Boiler",
+        "circulation_pump": "Circulation pump",
+        "heating": "Heating",
+        "water_heater": "Water heater"
+      }
+    },
+    "weekdays": {
+      "options": {
+        "friday": "Friday",
+        "monday": "Monday",
+        "saturday": "Saturday",
+        "sunday": "Sunday",
+        "thursday": "Thursday",
+        "tuesday": "Tuesday",
+        "wednesday": "Wednesday"
+      }
+    }
+  },
+  "services": {
+    "calibrate_meter": {
+      "description": "Allows to calibrate meter by pre-setting it's value.",
+      "fields": {
+        "value": {
+          "description": "Sets meter to this value.",
+          "name": "Value"
+        }
+      },
+      "name": "Calibrate meter"
+    },
+    "get_parameter": {
+      "description": "Gets device parameter.",
+      "fields": {
+        "device_id": {
+          "description": "Device to get parameter from.",
+          "name": "Device"
+        },
+        "name": {
+          "description": "Name of the parameter.",
+          "name": "Name"
+        }
+      },
+      "name": "Get parameter"
+    },
+    "get_schedule": {
+      "description": "Gets device schedule.",
+      "fields": {
+        "device_id": {
+          "description": "Device to get schedule from.",
+          "name": "Device"
+        },
+        "type": {
+          "description": "Type of the schedule.",
+          "name": "Type"
+        },
+        "weekdays": {
+          "description": "Weekdays for which to get the schedules.",
+          "name": "Weekdays"
+        }
+      },
+      "name": "Get schedule"
+    },
+    "reset_meter": {
+      "description": "Resets meter value.",
+      "name": "Reset meter"
+    },
+    "set_parameter": {
+      "description": "Sets device parameter.",
+      "fields": {
+        "device_id": {
+          "description": "Device to set parameter for.",
+          "name": "Device"
+        },
+        "name": {
+          "description": "Name of the parameter.",
+          "name": "Name"
+        },
+        "value": {
+          "description": "A value that parameter will be set to.",
+          "name": "Value"
+        }
+      },
+      "name": "Set parameter"
+    },
+    "set_schedule": {
+      "description": "Sets device schedule.",
+      "fields": {
+        "device_id": {
+          "description": "Device to set schedule for.",
+          "name": "Device"
+        },
+        "end_time": {
+          "description": "Time at which scheduled state will be cleared.",
+          "name": "End time"
+        },
+        "preset": {
+          "description": "Preset at scheduled time.",
+          "name": "Preset"
+        },
+        "start_time": {
+          "description": "Time at which scheduled state will be set.",
+          "name": "Start time"
+        },
+        "type": {
+          "description": "Type of the schedule.",
+          "name": "Type"
+        },
+        "weekdays": {
+          "description": "Weekdays for which to set the schedules.",
+          "name": "Weekdays"
+        }
+      },
+      "name": "Set schedule"
+    }
+  },
+  "system_health": {
+    "info": {
+      "connected_since": "Connected since",
+      "connection_losses": "Connection losses",
+      "custom_entities": "Custom entities",
+      "failed_frames": "Failed frames",
+      "failure_rate": "Failure rate",
+      "pyplumio_version": "PyPlumIO version",
+      "received_frames": "Received frames",
+      "sent_frames": "Sent frames"
+    }
+  }
+}
